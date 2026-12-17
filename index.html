@@ -115,14 +115,32 @@
 
 <h2>News</h2>
 <ul class="news">
+  <li><span class="date">Dec 2026</span><span><strong>ENCORE</strong> is accepted at ICLR 2027. It improves few-step diffusion samples with no additional function evaluations and no training.</span></li>
   <li><span class="date">Dec 2026</span><span>I presented the <strong>SARA</strong> poster at NeurIPS 2026 in Atlanta.</span></li>
-  <li><span class="date">Nov 2026</span><span>We have a follow-up on few-step sampling under review. It improves sample quality with no additional function evaluations.</span></li>
   <li><span class="date">Sep 2026</span><span>I presented <strong>EMKR</strong> and <strong>BCA</strong> at INTERSPEECH 2026 in Sydney.</span></li>
   <li><span class="date">Sep 2026</span><span><strong>SARA</strong> is accepted at NeurIPS 2026 (Main Track). We reduce diffusion inference cost by adapting the rank of each layer per step, with no retraining.</span></li>
   <li><span class="date">Jun 2026</span><span><strong>EMKR</strong> and <strong>BCA</strong> are accepted at INTERSPEECH 2026. With EMKR you can tell a model <em>when</em> to edit, not only what. <a href="https://jinwoo0302.github.io/emkr-demo/">Audio samples</a> are online.</span></li>
 </ul>
 
 <h2>Selected Papers</h2>
+
+<div class="paper">
+  <div class="thumb"><img src="images/encore.png" alt="ENCORE qualitative comparison"></div>
+  <div class="meta">
+    <p class="ptitle">ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction</p>
+    <p class="authors"><span class="me">Jinwoo Jung</span>, DongHoon Lim, Joon-Hyuk Chang, Defang Chen</p>
+    <p class="venue"><span class="tag">ICLR 2027</span></p>
+    <p class="tldr">
+      ENCORE is a training-free, post-hoc correction for few-step diffusion sampling. It reuses the
+      differences between consecutive denoising outputs, which the sampler otherwise discards, to
+      restore the lost per-band power and realign the feature mean, with no additional network
+      evaluation. It improves pixel-space, image latent, and audio latent diffusion models.
+    </p>
+    <p class="badges">
+      <a href="https://openreview.net/forum?id=iHUB7Hxryt">paper</a>
+    </p>
+  </div>
+</div>
 
 <div class="paper">
   <div class="thumb"><img src="images/sara.png" alt="SARA overview"></div>
@@ -180,7 +198,7 @@
 </div>
 
 <footer>
-  Last updated October 2026.
+  Last updated December 2026.
 </footer>
 
 </div>
