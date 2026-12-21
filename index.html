@@ -115,7 +115,7 @@
 
 <h2>News</h2>
 <ul class="news">
-  <li><span class="date">Dec 2026</span><span><strong>ENCORE</strong> is accepted at ICLR 2027. Because it runs after sampling, it brings further gains on top of existing fast solvers and acceleration methods. <a href="https://openreview.net/forum?id=iHUB7Hxryt">Paper</a>.</span></li>
+  <li><span class="date">Dec 2026</span><span><strong>ENCORE</strong> is accepted at ICLR 2027. It improves few-step samples after sampling by correcting the power deficit in every frequency band and the shift of the feature mean.</span></li>
   <li><span class="date">Dec 2026</span><span>I presented the <strong>SARA</strong> poster at NeurIPS 2026 in Atlanta.</span></li>
   <li><span class="date">Sep 2026</span><span>I presented <strong>EMKR</strong> and <strong>BCA</strong> at INTERSPEECH 2026 in Sydney.</span></li>
   <li><span class="date">Sep 2026</span><span><strong>SARA</strong> is accepted at NeurIPS 2026 (Main Track). We reduce diffusion inference cost by adapting the rank of each layer per step, with no retraining.</span></li>
@@ -131,10 +131,9 @@
     <p class="authors"><span class="me">Jinwoo Jung</span>, DongHoon Lim, Joon-Hyuk Chang, Defang Chen</p>
     <p class="venue"><span class="tag">ICLR 2027</span></p>
     <p class="tldr">
-      ENCORE is a training-free, post-hoc correction for few-step diffusion sampling. Few-step
-      samples lose power in every frequency band, and their feature mean shifts. ENCORE corrects
-      both after sampling, reusing the denoising outputs that the sampler has already computed,
-      with no additional network evaluation. It improves both image and audio diffusion models.
+      ENCORE is a training-free, post-hoc correction for few-step diffusion sampling. It reuses the
+      differences between consecutive denoising outputs that the sampler has already computed, so it
+      needs no additional network evaluation. It improves both image and audio diffusion models.
     </p>
     <p class="badges">
       <a href="https://openreview.net/forum?id=iHUB7Hxryt">paper</a>
