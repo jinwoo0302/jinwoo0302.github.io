@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jinwoo Jung</title>
-<meta name="description" content="M.S. student at Hanyang University. I work on diffusion models: deciding where an edit should land, and where inference compute should go.">
+<meta name="description" content="M.S. student at Hanyang University. I work on making diffusion models faster and easier to control.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -84,15 +84,19 @@
     <h1>Jinwoo Jung</h1>
     <p class="bio">
       Hello! I am Jinwoo Jung, an M.S. student at <strong>Hanyang University</strong>, advised by
-      Prof. Joon-Hyuk Chang in the <a href="https://asmllab.hanyang.ac.kr/kor/page/index.php">ASML Lab</a>,
-      where I work on diffusion models &mdash; controllable generation and efficient inference.
+      Prof. Joon-Hyuk Chang in the <a href="https://asmllab.hanyang.ac.kr/kor/page/index.php">ASML Lab</a>.
+      I work on making diffusion models faster and easier to control, so that users can edit images,
+      video and audio interactively, in real time.
     </p>
     <p class="bio">
-      I built an audio editing model that applies an edit only to the time span specified in the
-      instruction and leaves the rest of the recording unchanged (INTERSPEECH 2026,
-      <a href="https://jinwoo0302.github.io/emkr-demo/">demo</a>), and worked on adapting the rank of
-      each layer per timestep and per block to reduce inference cost without retraining, on both
-      image and audio diffusion models (NeurIPS 2026).
+      For speed, I develop methods that use a pretrained model as it is, without retraining.
+      <strong>ENCORE</strong> (ICLR 2027) corrects two systematic gaps in samples generated in only a few
+      steps, a loss of power across frequency bands and a shift of the feature mean, with no additional
+      network evaluation. <strong>SARA</strong> (NeurIPS 2026) adapts the rank of each layer at every step,
+      so that less computation is spent where less is needed. For control, I built <strong>EMKR</strong>
+      (INTERSPEECH 2026, <a href="https://jinwoo0302.github.io/emkr-demo/">demo</a>), an audio editor that
+      changes a sound only within the time interval the user specifies and leaves the rest of the audio
+      unchanged.
     </p>
     <p class="bio">
       I received a B.S. in Computer Science from Konkuk University, and spent a semester at
@@ -115,7 +119,7 @@
 
 <h2>News</h2>
 <ul class="news">
-  <li><span class="date">Dec 2026</span><span><strong>ENCORE</strong> is accepted at ICLR 2027. It improves few-step samples after sampling by correcting the power deficit in every frequency band and the shift of the feature mean.</span></li>
+  <li><span class="date">Dec 2026</span><span><strong>ENCORE</strong> is accepted at ICLR 2027. It improves few-step samples after sampling by correcting the loss of power across frequency bands and the shift of the feature mean.</span></li>
   <li><span class="date">Dec 2026</span><span>I presented the <strong>SARA</strong> poster at NeurIPS 2026 in Atlanta.</span></li>
   <li><span class="date">Sep 2026</span><span>I presented <strong>EMKR</strong> and <strong>BCA</strong> at INTERSPEECH 2026 in Sydney.</span></li>
   <li><span class="date">Sep 2026</span><span><strong>SARA</strong> is accepted at NeurIPS 2026 (Main Track). We reduce diffusion inference cost by adapting the rank of each layer per step, with no retraining.</span></li>
@@ -137,6 +141,7 @@
     </p>
     <p class="badges">
       <a href="https://openreview.net/forum?id=iHUB7Hxryt">paper</a>
+      <a href="https://github.com/jinwoo0302/ENCORE">code</a>
     </p>
   </div>
 </div>
